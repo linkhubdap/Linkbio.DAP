@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body, html { 
+            width: 100%; height: 100%; 
+            overflow: hidden; 
+            background-color: #000;
+            display: flex; justify-content: center; align-items: center;
+            font-family: 'Inter', -apple-system, sans-serif;
+        }
+
+        .mobile-frame {
+            width: 100%; max-width: 400px;
+            height: 100dvh;
+            background: radial-gradient(circle at center, #151515 0%, #000 100%);
+            position: relative;
+            display: flex; flex-direction: column;
+            padding: 20px;
+            justify-content: space-between; /* Distribui os blocos perfeitamente */
+            align-items: stretch;
+        }
+
+        .header { text-align: center; }
+        .header h1 { font-size: 1.5rem; font-weight: 900; color: #d4af37; text-transform: uppercase; letter-spacing: -1px; }
+        
+        .cta-section { margin-top: 10px; }
+        .cta-text { font-size: 0.85rem; color: #fff; font-weight: 800; margin-bottom: 6px; text-transform: uppercase; }
+        .cta-text span { color: #2ecc71; animation: blink 1.5s infinite; } 
+
+        @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+
+        .copy-box {
+            background: rgba(212, 175, 55, 0.1);
+            border: 2px solid #d4af37;
+            border-radius: 12px;
+            padding: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+        }
+        
+        .url-display { font-size: 0.65rem; color: #fff; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .copy-label { font-size: 0.65rem; color: #d4af37; font-weight: 900; margin-left: 10px; }
+
+        .free-call { font-size: 0.65rem; color: #2ecc71; font-weight: 700; margin-top: 4px; display: block; }
+
+        .tools-container { 
+            width: 100%; 
+            display: flex;
+            flex-direction: column;
+            gap: 6px; /* Espaço reduzido para caber tudo sem scroll */
+        }
+
+        .tool-card {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px; padding: 8px 12px;
+            display: flex;
+            align-items: center; justify-content: space-between;
+        }
+
+        .tool-info { display: flex; align-items: center; gap: 10px; }
+        .tool-name { font-size: 0.75rem; font-weight: 700; color: #fff; display: block; }
+        .tool-desc { font-size: 0.55rem; color: #777; }
+
+        .buy-btn {
+            background: #d4af37; color: #000;
+            text-decoration: none; font-weight: 900;
+            padding: 6px 8px;
+            border-radius: 10px; transition: 0.2s;
+            text-align: center;
+            min-width: 90px;
+        }
+
+        .price-val { font-size: 1rem; display: block; line-height: 1; }
+        .buy-txt { font-size: 0.5rem; text-transform: uppercase; display: block; margin-top: 1px; }
+
+        .master-box {
+            background: linear-gradient(135deg, #d4af37 0%, #f1d592 100%);
+            border-radius: 15px; padding: 12px;
+            text-align: center; color: #000;
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
+        }
+        .master-box h2 { font-size: 1rem; font-weight: 900; }
+        .master-box .big-price { font-size: 1.8rem; font-weight: 900; display: block; margin: 2px 0; }
+        
+        .master-btn {
+            display: block; background: #000; color: #fff;
+            text-decoration: none; font-weight: 900;
+            padding: 10px; border-radius: 10px; font-size: 0.75rem;
+            text-transform: uppercase;
+        }
+
+        .footer-tag { font-size: 0.5rem; color: #444; text-align: center; text-transform: uppercase; font-weight: bold; margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+    <div class="mobile-frame">
+        <div class="header">
+            <h1>LinkHub Pro</h1>
+            
+            <div class="cta-section">
+                <p class="cta-text">🚀 USE <span>GRÁTIS</span> AGORA:</p>
+                <div class="copy-box" onclick="copyLink()">
+                    <span class="url-display" id="url-text">https://linkhubdap.github.io/LinkHub.DAP.GRATIS/</span>
+                    <span class="copy-label">COPIAR</span>
+                </div>
+                <span class="free-call">Aproveite as funções gratuitas limitadas!</span>
+            </div>
+        </div>
+
+        <div class="tools-container">
+            <div class="tool-card">
+                <div class="tool-info">
+                    <span style="font-size: 1rem;">📊</span>
+                    <div><span class="tool-name">Analytics</span><span class="tool-desc">Ver cliques em real-time</span></div>
+                </div>
+                <a href="https://wa.me/5551984107530?text=Olá! Gostaria de comprar o item: ANALYTICS (R$ 5)" class="buy-btn">
+                    <span class="price-val">R$ 5</span>
+                    <span class="buy-txt">COMPRAR AGORA</span>
+                </a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-info">
+                    <span style="font-size: 1rem;">🎬</span>
+                    <div><span class="tool-name">Vídeos</span><span class="tool-desc">YouTube na sua Bio</span></div>
+                </div>
+                <a href="https://wa.me/5551984107530?text=Olá! Gostaria de comprar o item: VÍDEOS NA BIO (R$ 5)" class="buy-btn">
+                    <span class="price-val">R$ 5</span>
+                    <span class="buy-txt">COMPRAR AGORA</span>
+                </a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-info">
+                    <span style="font-size: 1rem;">🔥</span>
+                    <div><span class="tool-name">Destaque</span><span class="tool-desc">Botão que pulsa</span></div>
+                </div>
+                <a href="https://wa.me/5551984107530?text=Olá! Gostaria de comprar o item: BOTÃO DESTAQUE (R$ 5)" class="buy-btn">
+                    <span class="price-val">R$ 5</span>
+                    <span class="buy-txt">COMPRAR AGORA</span>
+                </a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-info">
+                    <span style="font-size: 1rem;">👑</span>
+                    <div><span class="tool-name">Sua Marca</span><span class="tool-desc">Remover logos do App</span></div>
+                </div>
+                <a href="https://wa.me/5551984107530?text=Olá! Gostaria de comprar o item: MARCA PRÓPRIA (R$ 5)" class="buy-btn">
+                    <span class="price-val">R$ 5</span>
+                    <span class="buy-txt">COMPRAR AGORA</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="master-box">
+            <h2>MASTER COMPLETO</h2>
+            <span class="big-price">R$ 20</span>
+            <a href="https://wa.me/5551984107530?text=Olá! Quero o MASTER COMPLETO (R$ 20)" class="master-btn">LIBERAR TUDO AGORA</a>
+        </div>
+
+        <div class="footer-tag">Ativação Imediata via WhatsApp</div>
+    </div>
+
+    <script>
+        function copyLink() {
+            const linkText = document.getElementById('url-text').innerText;
+            navigator.clipboard.writeText(linkText).then(() => {
+                const label = document.querySelector('.copy-label');
+                label.innerText = 'COPIADO!';
+                setTimeout(() => { label.innerText = 'COPIAR'; }, 2000);
+            });
+        }
+    </script>
+
+</body>
+</html>
